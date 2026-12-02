@@ -1,0 +1,6 @@
+# Oyun dosyalarindan uretilen pak'lar asla repoya girmesin (Techland icerigi)
+*.pak
+*.scr
+*.gui
+__pycache__/
+*.pyc
